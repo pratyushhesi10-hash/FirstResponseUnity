@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>First Response • Station 17</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2236%22%20height%3D%2240%22%20viewBox%3D%220%200%2036%2040%22%3E%3Cpath%20d%3D%22M2%203H34V21Q34%2030%2018%2038Q2%2030%202%2021Z%22%20fill%3D%22%23b93531%22%20stroke%3D%22%23ffc75e%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20fill%3D%22white%22%20d%3D%22M15%209H21V15H27V21H21V27H15V21H9V15H15Z%22%2F%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#0b1824">
+<style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;color:#f6f7f3;background:#0d1925 url('cover.jpg') center/cover;font:16px system-ui,sans-serif}canvas{width:100vw;height:100vh;display:block;outline:none;cursor:crosshair}button,select{font:inherit;color:inherit;background:#23384b;border:1px solid #8298ab66;border-radius:7px;padding:12px 17px;cursor:pointer;font-weight:650}button:hover,select:hover{filter:brightness(1.23);border-color:#ffbf50}button:focus-visible,select:focus-visible{outline:3px solid white}button:disabled{opacity:.7;cursor:wait}[hidden]{display:none!important}
+#screen{position:absolute;inset:0;display:flex;align-items:center;background:linear-gradient(90deg,#081523 1%,#0a1828f7 29%,#0a1828d4 44%,#07172930 78%);padding:3vh 6vw;overflow:auto}
+article{width:min(414px,49vw);margin:auto 0}header{display:flex;align-items:center;gap:13px;text-transform:uppercase;letter-spacing:2.4px;font-size:12px;font-weight:800;color:#f7c35b}
+h1{margin:22px 0 16px;font-size:clamp(43px,min(7.7vw,10vh),89px);line-height:.91;letter-spacing:-.055em;text-transform:uppercase;font-weight:950}
+p{line-height:1.55;color:#d2dfec;margin:14px 0 21px}label{font-size:11px;text-transform:uppercase;font-weight:800;letter-spacing:1.7px;color:#a4b9cc;flex:1}
+.row{display:flex;gap:10px}select{display:block;width:100%;font-size:14px;margin-top:6px;padding:11px 6px;font-weight:600;background:#152739}
+#go{background:#ffc354;color:#111d2a;width:100%;margin:16px 0 10px;text-align:left;padding:15px 20px;font-size:17px;border:0}
+.row button{flex:1}footer{margin-top:21px;font-size:12px;color:#b5c5d7}#hud{position:absolute;inset:0;pointer-events:none}#hud button{pointer-events:auto;font-size:13px;padding:9px 14px}
+nav,#tip{position:absolute;display:flex;align-items:center;gap:14px;background:#0c1b2ced;box-shadow:0 6px 20px #0003;border-radius:10px;padding:10px 14px}
+nav{top:15px;right:16px}b{color:#ffd071}#tip{bottom:15px;left:50%;transform:translateX(-50%);width:max-content;max-width:94%;border-left:4px solid #ffc354;font-size:14px}#panel{background:#091829f5;max-width:620px;width:85%;margin:auto;padding:26px;border:1px solid #40556a;border-radius:16px}
+h2{margin:0;font-size:29px}dl{display:grid;grid-template-columns:38% 1fr;margin:16px 0;gap:10px;font-size:14px}dt{font-weight:750;color:#ffc354}dd{margin:0}#feedback{color:#ffca6c}
+@media(max-height:590px){article{width:min(390px,55vw)}h1{font-size:42px;line-height:1;margin:12px 0}p,footer{margin:9px 0}#go,button,select{padding:8px}#go{margin:10px 0}#panel{padding:16px}dl{gap:5px}}
+#screen{background:linear-gradient(90deg,#081522 0%,rgba(8,21,34,.98) 27%,rgba(8,21,34,.89) 39%,rgba(8,21,34,.08) 68%,rgba(8,21,34,.12)),url('cover.jpg') 40% 50%/cover no-repeat,#101e2d}
+article{background:transparent}
+header{font-size:.875rem}button,select{font-size:1rem}label{font-size:.875rem}
+select{appearance:none;cursor:pointer;padding-right:30px;background:#14283b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Cpath d='M2 2l5 5 5-5' stroke='%23dee6eb' stroke-width='1.8' fill='none'/%3E%3C/svg%3E") no-repeat right 10px center}
+#go{text-align:center;font-weight:750}
+button:not(:disabled):hover{filter:brightness(1.12)}
+#hud button,#tip,#feedback{font-size:.94rem}
+#panel{max-height:100%;overflow:auto}
+#screen{align-items:safe center}
+#panel dt{align-self:center}
+#panel dl{grid-template-columns:38% minmax(0,1fr);gap:.72rem}
+#panel dd{line-height:1.35}
+#tip:has(#feedback:empty){gap:0}
+#feedback:empty{display:none}
+@media(max-width:900px){#screen{background:linear-gradient(90deg,#071524 2%,#071524f5 40%,#07152444),url('cover.jpg') 56% center/cover no-repeat,#101e2d}}
+@media(max-width:580px){#screen{padding:1.5rem;align-items:safe center;background:linear-gradient(#081725b0,#081725f2 42%,#081725),url('cover.jpg') 56% top/auto 66% no-repeat,#071524}#menu{margin:auto;width:100%}h1{font-size:clamp(2.7rem,14vw,4rem)}.row{flex-wrap:wrap}label{flex:1 0 100%}#panel{padding:1rem}#panel dl{grid-template-columns:1fr;gap:.35rem}#panel dd{padding-bottom:.5rem}header{font-size:.8rem}nav{right:8px;top:8px}#tip{flex-direction:column;max-width:96vw}}
+@media(max-height:540px){header{display:none}h1{font-size:2.1rem;margin:0 0 .5rem} #desc{margin:.25rem 0 .75rem}footer{margin-top:.4rem}}
+</style></head><body>
+<canvas id="game" tabindex="0" width="1280" height="720" aria-label="Station 17 simulation"></canvas>
+<div id="screen"><article id="menu">
+<header><svg width="36" height="40" viewBox="0 0 36 40"><path d="M2 3H34V21Q34 30 18 38Q2 30 2 21Z" fill="#b93531" stroke="#ffc75e" stroke-width="2"/><path fill="white" d="M15 9H21V15H27V21H21V27H15V21H9V15H15Z"/></svg> Station 17 &nbsp; / &nbsp; Training bay</header>
+<h1 id="title">First<br>Response</h1>
+<p id="desc" aria-live="polite">Open the red kit and treat a graze on the mannequin’s arm, or practice getting the kit onto the marked pad.</p>
+<div class="row"><label>Exercise<select id="exercise"><option value="care">Forearm graze</option><option value="handling">Kit handling</option></select></label>
+<label>Mode<select id="mode"><option value="guided">Guided training</option><option value="timed">Timed · 90 sec</option></select></label></div>
+<button id="go" disabled>Loading station…</button><div class="row"><button id="help">Controls</button><button id="restart" disabled>Restart</button></div>
+<footer>Keyboard and mouse required &nbsp; · &nbsp; Simulation only</footer></article>
+<section id="panel" hidden><h2>Controls</h2>
+<dl><dt>W A S D · C</dt><dd>Move · Toggle crouch</dd><dt>Right drag · H</dt><dd>Look around · Return to bench view</dd>
+<dt>Click case or E</dt><dd>Open the kit, or carry it in Handling</dd>
+<dt>Click packet or 1 2 3</dt><dd>Wipe, gauze or dressing. E unwraps it.</dd>
+<dt>F · G</dt><dd>Align at the pad · Drop item</dd>
+<dt>Wipe</dt><dd>Hold Space for a second, then hold → to sweep across. Or drag across the mark.</dd>
+<dt>Gauze</dt><dd>Hold Space for one second, release to lift, repeat.</dd>
+<dt>Dressing</dt><dd>Hold Space until ready, then release.</dd>
+<dt>Kit handling</dt><dd>Move the mouse to carry. Click to release, or F to center and E to place.</dd>
+<dt>B · P · R</dt><dd>Restock in guided mode · Pause · Restart</dd></dl>
+<button id="back">Back</button></section></div>
+<div id="hud" hidden><nav><b id="clock"></b><span id="progress"></span><button id="pause">Pause &nbsp; P</button></nav><div id="tip"><span id="hint"></span><span id="feedback"></span></div></div>
+<script src="Build/Web.loader.js"></script><script src="station.js"></script></body></html>
+

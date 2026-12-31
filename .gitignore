@@ -1,0 +1,25 @@
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Obj/
+/Builds/
+/MemoryCaptures/
+/Recordings/
+/Source Assets/References/
+/Source Assets/Materials/
+.DS_Store
+*.blend[0-9]
+*.csproj
+*.sln
+*.slnx
+/.station-work/
+
+/.codex/
+/.vs/
+/.idea/
+.env
+.env.*
+*.keystore
+*.p12
+*.pfx
