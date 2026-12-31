@@ -1,6 +1,8 @@
 # First Response
 
-We built Station 17 for TSA's Virtual Reality Simulation event. The first version was a simple test: could you pick up a first aid kit and set it down on the right pad? We kept that exercise as **Kit handling**. The other one, **Forearm graze**, gives you a reason to open the kit.
+[**Play Station 17 in your browser**](https://station-17-first-response.bigledge16.chatgpt.site) · Keyboard and mouse · No headset required
+
+We built Station 17 for TSA's Virtual Reality Simulation event. The first version was a simple test: could you pick up a first aid kit and set it down on the right pad? We kept that exercise as **Kit handling**. In **Forearm graze**, you open that same kit and use the supplies inside.
 
 ![The Station 17 workbench with the red kit, practice arm and training menu](docs/captures/comfort/after/01.jpg)
 
@@ -17,7 +19,7 @@ Start with **Forearm graze** in **Guided training**. Open the red case with **E*
 | Line up the kit and place it | F, then E |
 | Pause or restart | P or R |
 
-If you have the web ZIP, upload it intact as an HTML5 game or unzip it and serve the folder with `python3 -m http.server 8000 --bind 127.0.0.1`. Open [localhost:8000](http://localhost:8000). Double-clicking the HTML file won't load Unity's data.
+If you’re working from the ZIP, follow the [local launch instructions](DesktopDemo/README.md#run-the-zip). Opening `index.html` directly won’t load Unity’s data.
 
 ## Open the Unity project
 
